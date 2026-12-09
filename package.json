@@ -1,0 +1,25 @@
+{
+  "name": "newslens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NewsLens AI — Analyze. Compare. Understand. AI-Powered Indian News Intelligence Platform",
+  "scripts": {
+    "backend": "npm --prefix backend run dev",
+    "server": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "client": "npm --prefix frontend run dev",
+    "ai": "cd ai-service && python -m uvicorn app.main:app --reload --port 8000",
+    "start": "node start-all.js",
+    "dev": "node start-all.js"
+  },
+  "keywords": [
+    "news-intelligence",
+    "indian-news",
+    "ai-news-comparison",
+    "fastapi",
+    "react",
+    "express"
+  ],
+  "author": "NewsLens AI Team",
+  "license": "ISC"
+}
